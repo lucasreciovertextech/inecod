@@ -1,0 +1,375 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    [x-cloak] {
+        display: none !important;
+    }
+
+    body {
+        @apply text-inecod-black;
+    }
+}
+
+@layer components {
+    .brand-logo-sidebar {
+        @apply block h-auto w-full max-w-[200px] object-contain object-left;
+    }
+
+    .admin-sidebar__brand-logo {
+        @apply inline-flex w-full max-w-[210px] rounded-lg bg-white px-3 py-2 shadow-sm;
+    }
+
+    .btn-admin {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg bg-inecod-navy px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-inecod-navy-light focus:outline-none focus:ring-2 focus:ring-inecod-blue focus:ring-offset-2 no-underline;
+    }
+
+    .btn-admin-ghost {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-inecod-navy shadow-sm transition hover:border-inecod-blue hover:bg-slate-50 hover:text-inecod-blue-dark no-underline;
+    }
+
+    .btn-row-action {
+        @apply inline-flex h-8 w-8 items-center justify-center rounded-md shadow-sm transition focus:outline-none focus-visible:ring-2 focus-visible:ring-inecod-blue/70;
+    }
+
+    .btn-row-action--expediente {
+        @apply border border-inecod-blue-dark bg-inecod-blue text-white hover:border-inecod-navy hover:bg-inecod-blue-dark;
+    }
+
+    .btn-row-action--secondary {
+        @apply border border-inecod-navy bg-inecod-navy text-white hover:border-inecod-navy-light hover:bg-inecod-navy-light;
+    }
+
+    .btn-row-action--accent {
+        @apply border border-cyan-800 bg-cyan-700 text-white hover:border-cyan-900 hover:bg-cyan-800;
+    }
+
+    .btn-row-action--dark {
+        @apply border border-slate-700 bg-slate-700 text-white hover:border-slate-800 hover:bg-slate-800;
+    }
+
+    .btn-row-action--edit {
+        @apply border border-slate-400 bg-white text-inecod-navy hover:border-inecod-blue hover:bg-slate-50;
+    }
+
+    .btn-row-action--danger {
+        @apply border border-red-400 bg-white text-red-700 hover:border-red-500 hover:bg-red-50;
+    }
+
+    .dt-cell-actions {
+        @apply inline-flex flex-nowrap items-center justify-end gap-1;
+    }
+
+    .dt-cell-actions form {
+        @apply inline-flex m-0 items-center;
+    }
+
+    .admin-table .col-actions {
+        @apply w-[1%] whitespace-nowrap text-right;
+    }
+
+    .form-input {
+        @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-inecod-black shadow-sm placeholder:text-slate-400 focus:border-inecod-blue focus:outline-none focus:ring-2 focus:ring-inecod-blue/25;
+    }
+
+    .form-label {
+        @apply mb-1.5 block text-sm font-semibold text-slate-700;
+    }
+
+    select.form-input {
+        @apply cursor-pointer;
+    }
+
+    .admin-shell {
+        @apply min-h-screen bg-inecod-muted antialiased;
+    }
+
+    .admin-main {
+        @apply flex-1 p-4 md:p-6 lg:p-8;
+    }
+
+    .admin-card {
+        @apply overflow-hidden rounded-xl border border-slate-300 bg-white shadow-card;
+    }
+
+    .admin-card__head {
+        @apply border-b border-slate-300 bg-slate-100 px-4 py-3.5 sm:px-6;
+    }
+
+    .admin-card__head-title {
+        @apply text-sm font-bold uppercase tracking-wide text-inecod-navy;
+    }
+
+    .admin-page-header {
+        @apply mb-6 flex flex-wrap items-center justify-between gap-4;
+    }
+
+    .admin-page-header__title {
+        @apply text-2xl font-bold tracking-tight text-inecod-navy;
+    }
+
+    .admin-page-header__description {
+        @apply mt-1 text-sm font-medium text-slate-600;
+    }
+
+    .admin-sidebar {
+        @apply fixed inset-y-0 left-0 z-40 flex w-64 flex-col border-r border-inecod-navy-light bg-inecod-navy text-white transition-transform duration-200 ease-in-out;
+    }
+
+    .admin-sidebar__brand {
+        @apply flex min-h-16 items-center border-b border-white/10 bg-inecod-navy px-4 py-3 no-underline;
+    }
+
+    .admin-sidebar__section {
+        @apply mb-2 px-3 text-[11px] font-bold uppercase tracking-wider text-slate-400;
+    }
+
+    .nav-sidebar-link {
+        @apply flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm font-medium text-slate-300 no-underline transition-colors duration-150;
+    }
+
+    .nav-sidebar-link:hover {
+        @apply bg-white/10 text-white;
+    }
+
+    .nav-sidebar-link-active {
+        @apply bg-inecod-blue text-white shadow-sm;
+    }
+
+    .nav-sidebar-link-active:hover {
+        @apply bg-inecod-blue-dark text-white;
+    }
+
+    .nav-icon {
+        @apply w-5 shrink-0 text-center text-[0.9rem];
+    }
+
+    .nav-sidebar-sublink {
+        @apply flex items-center rounded-lg py-2 pl-3 pr-3 text-[13px] font-medium text-slate-400 no-underline transition-colors duration-150;
+    }
+
+    .nav-sidebar-sublink:hover {
+        @apply bg-white/10 text-white;
+    }
+
+    .nav-sidebar-sublink-active {
+        @apply bg-white/15 font-semibold text-white;
+    }
+
+    .admin-navbar {
+        @apply sticky top-0 z-20 flex h-14 items-center justify-between border-b border-slate-300 bg-white px-4 shadow-sm md:px-6;
+    }
+
+    .admin-user-menu {
+        @apply absolute right-0 top-full z-30 mt-2 min-w-[11rem] origin-top-right overflow-hidden rounded-lg border border-slate-300 bg-white py-1 shadow-lg;
+    }
+
+    .admin-user-menu__item {
+        @apply flex w-full items-center gap-2.5 px-4 py-2.5 text-left text-sm text-inecod-navy no-underline transition hover:bg-slate-100;
+    }
+
+    .admin-user-menu__item--danger {
+        @apply text-red-700 hover:bg-red-50;
+    }
+
+    .admin-footer {
+        @apply mt-auto flex flex-col items-center justify-center gap-1 border-t border-slate-300 bg-white px-4 py-4 text-center sm:flex-row sm:gap-4 md:px-6;
+    }
+
+    .admin-footer__copy {
+        @apply text-xs font-medium text-slate-500;
+    }
+
+    .admin-footer__credit {
+        @apply text-xs text-slate-400;
+    }
+
+    .alert-success {
+        @apply mb-4 flex items-center gap-2 rounded-lg border border-emerald-300 bg-emerald-50 px-4 py-3 text-sm font-medium text-emerald-900 shadow-sm;
+    }
+
+    .alert-warning {
+        @apply mb-4 flex items-start gap-3 rounded-lg border border-amber-400 bg-amber-50 px-4 py-3 text-sm font-medium text-amber-950;
+    }
+
+    .stat-card {
+        @apply admin-card p-5 transition-shadow duration-200 hover:border-inecod-blue hover:shadow-md;
+    }
+
+    .stat-card__icon {
+        @apply flex h-12 w-12 items-center justify-center rounded-xl bg-inecod-navy text-white;
+    }
+
+    .stat-card__label {
+        @apply text-sm font-semibold text-slate-600;
+    }
+
+    .stat-card__value {
+        @apply mt-1 text-3xl font-bold tracking-tight text-inecod-navy;
+    }
+
+    .stat-card__link {
+        @apply mt-2 text-xs font-semibold text-inecod-blue transition group-hover:text-inecod-blue-dark;
+    }
+
+    .quick-access-tile {
+        @apply flex flex-col items-center justify-center gap-2 rounded-xl border border-slate-300 bg-white p-4 text-center shadow-sm transition hover:border-inecod-blue hover:bg-slate-50 hover:shadow-md no-underline;
+    }
+
+    .quick-access-tile__icon {
+        @apply flex h-10 w-10 items-center justify-center rounded-lg bg-inecod-navy text-white;
+    }
+
+    .quick-access-tile__label {
+        @apply text-sm font-semibold text-inecod-navy;
+    }
+
+    .filter-grid {
+        @apply grid gap-4 md:grid-cols-12 md:items-end;
+    }
+
+    .form-grid {
+        @apply grid gap-4 sm:grid-cols-2;
+    }
+
+    .form-grid__full {
+        @apply sm:col-span-2;
+    }
+
+    .working-day-row {
+        @apply grid grid-cols-3 items-end gap-2 sm:gap-3;
+    }
+
+    .working-day-row .form-label {
+        @apply mb-1 text-xs;
+    }
+
+    .working-day-row .form-input {
+        @apply min-w-0 px-2 py-2 text-sm;
+    }
+
+    .admin-table-wrap {
+        @apply overflow-x-auto px-4 pb-4 pt-2 sm:px-6 sm:pb-6;
+    }
+
+    .admin-table {
+        @apply w-full min-w-[640px] text-sm;
+    }
+
+    .admin-table thead th {
+        @apply border-b border-inecod-navy-light bg-inecod-navy px-4 py-3 text-left text-xs font-bold uppercase tracking-wide text-white;
+    }
+
+    .admin-table tbody td {
+        @apply border-b border-slate-200 px-4 py-3 text-slate-800;
+    }
+
+    .admin-table tbody tr:hover {
+        @apply bg-slate-50;
+    }
+
+    .admin-table__link {
+        @apply font-semibold text-inecod-blue hover:text-inecod-blue-dark hover:underline;
+    }
+
+    .admin-crud-form .form-grid > div > .form-label {
+        @apply text-slate-700;
+    }
+
+    .form-error {
+        @apply mt-1 text-xs font-medium text-red-600;
+    }
+
+    .form-hint {
+        @apply mt-1 text-xs text-slate-500;
+    }
+
+    .form-input.is-invalid {
+        @apply border-red-500 ring-1 ring-red-200;
+    }
+
+    .detail-grid {
+        @apply grid gap-4 sm:grid-cols-2;
+    }
+
+    .detail-field {
+        @apply text-sm;
+    }
+
+    .detail-field__label {
+        @apply text-xs font-bold uppercase tracking-wide text-slate-500;
+    }
+
+    .detail-field__value {
+        @apply mt-1 font-medium text-inecod-navy;
+    }
+
+    .status-badge {
+        @apply inline-flex rounded-full px-2.5 py-1 text-xs font-bold uppercase tracking-wide;
+    }
+
+    .status-badge--pending {
+        @apply bg-amber-100 text-amber-900;
+    }
+
+    .status-badge--done {
+        @apply bg-emerald-100 text-emerald-900;
+    }
+
+    .status-badge--cancelled {
+        @apply bg-red-100 text-red-800;
+    }
+
+    .slot-grid {
+        @apply flex min-h-[44px] flex-wrap gap-2;
+    }
+
+    .slot {
+        @apply cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-inecod-navy transition hover:border-inecod-blue hover:bg-slate-50;
+    }
+
+    .slot.selected {
+        @apply border-inecod-blue bg-inecod-blue text-white hover:bg-inecod-blue-dark;
+    }
+
+    .day-grid {
+        @apply grid gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4;
+    }
+
+    .day-btn {
+        @apply flex cursor-pointer flex-col rounded-lg border border-slate-300 bg-white px-4 py-3 text-left transition hover:border-inecod-blue hover:bg-slate-50;
+    }
+
+    .day-btn.selected {
+        @apply border-inecod-blue bg-inecod-blue/5 ring-2 ring-inecod-blue/30;
+    }
+
+    .day-btn__weekday {
+        @apply text-xs font-bold uppercase tracking-wide text-slate-500;
+    }
+
+    .day-btn__date {
+        @apply mt-1 text-base font-bold text-inecod-navy;
+    }
+
+    .day-btn__count {
+        @apply mt-1 text-xs text-slate-500;
+    }
+
+    .expediente-tab {
+        @apply inline-flex items-center gap-2 border-b-2 border-transparent px-4 py-3 text-sm font-semibold text-slate-500 transition hover:border-inecod-blue/40 hover:text-inecod-navy no-underline;
+    }
+
+    .expediente-tab--active {
+        @apply border-inecod-blue text-inecod-navy;
+    }
+
+    .expediente-tab__count {
+        @apply inline-flex min-w-[1.25rem] items-center justify-center rounded-full bg-slate-100 px-1.5 py-0.5 text-xs font-bold text-slate-600;
+    }
+
+    .expediente-tab--active .expediente-tab__count {
+        @apply bg-inecod-blue/15 text-inecod-navy;
+    }
+}

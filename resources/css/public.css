@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body.public-shell {
+        @apply min-h-screen bg-inecod-muted text-inecod-black antialiased;
+    }
+}
+
+@layer components {
+    .public-header {
+        @apply sticky top-0 z-20 border-b border-slate-300 bg-white shadow-sm;
+    }
+
+    .public-header__inner {
+        @apply mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6;
+    }
+
+    .public-header__brand {
+        @apply flex items-center gap-3 no-underline;
+    }
+
+    .public-header__logo {
+        @apply h-10 w-auto max-w-[140px] object-contain sm:h-11 sm:max-w-[160px];
+    }
+
+    .public-header__title {
+        @apply hidden text-sm font-semibold text-inecod-navy sm:block;
+    }
+
+    .public-header__link {
+        @apply inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-inecod-navy no-underline transition hover:border-inecod-blue hover:bg-slate-50 hover:text-inecod-blue;
+    }
+
+    .public-wrap {
+        @apply mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-10;
+    }
+
+    .public-footer {
+        @apply border-t border-slate-300 bg-white py-5 text-center text-xs text-slate-500;
+    }
+
+    .page-header {
+        @apply mb-8;
+    }
+
+    .page-header h1 {
+        @apply text-2xl font-bold tracking-tight text-inecod-navy sm:text-3xl;
+    }
+
+    .page-header .muted {
+        @apply mt-2 text-sm text-slate-600;
+    }
+
+    .page-header .muted a {
+        @apply font-medium text-inecod-blue no-underline hover:text-inecod-blue-dark hover:underline;
+    }
+
+    .booking-grid {
+        @apply grid gap-4;
+    }
+
+    .booking-grid--2 {
+        @apply sm:grid-cols-2;
+    }
+
+    .booking-grid--3 {
+        @apply sm:grid-cols-2 lg:grid-cols-3;
+    }
+
+    .card {
+        @apply block rounded-xl border border-slate-300 bg-white p-5 shadow-card no-underline transition hover:border-inecod-blue hover:shadow-md;
+    }
+
+    .card h3 {
+        @apply text-lg font-bold text-inecod-navy;
+    }
+
+    .card .muted {
+        @apply mt-1 text-sm text-slate-600;
+    }
+
+    .card--selectable {
+        @apply flex items-start gap-4;
+    }
+
+    .card__icon {
+        @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-inecod-navy text-lg text-white;
+    }
+
+    .alert {
+        @apply mb-6 flex items-start gap-2 rounded-lg border px-4 py-3 text-sm;
+    }
+
+    .alert-success {
+        @apply border-emerald-300 bg-emerald-50 font-medium text-emerald-900;
+    }
+
+    .alert-error {
+        @apply border-red-300 bg-red-50 text-red-900;
+    }
+
+    .alert-error ul {
+        @apply m-0 list-disc pl-5;
+    }
+
+    .form-group {
+        @apply mb-4;
+    }
+
+    .form-group label {
+        @apply mb-1.5 block text-sm font-semibold text-slate-700;
+    }
+
+    .form-control {
+        @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-inecod-black shadow-sm placeholder:text-slate-400 focus:border-inecod-blue focus:outline-none focus:ring-2 focus:ring-inecod-blue/25;
+    }
+
+    textarea.form-control {
+        @apply min-h-[96px] resize-y;
+    }
+
+    .form-section-title {
+        @apply mb-4 mt-6 border-b border-slate-200 pb-2 text-sm font-bold uppercase tracking-wide text-inecod-navy;
+    }
+
+    .slot-grid {
+        @apply flex min-h-[44px] flex-wrap gap-2;
+    }
+
+    .slot {
+        @apply cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-inecod-navy transition hover:border-inecod-blue hover:bg-slate-50;
+    }
+
+    .slot.selected {
+        @apply border-inecod-blue bg-inecod-blue text-white hover:bg-inecod-blue-dark;
+    }
+
+    .btn {
+        @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold no-underline transition;
+    }
+
+    .btn-primary {
+        @apply border border-inecod-navy bg-inecod-navy text-white hover:bg-inecod-navy-light;
+    }
+
+    .btn-ghost {
+        @apply border border-slate-300 bg-white text-inecod-navy hover:border-inecod-blue hover:bg-slate-50;
+    }
+
+    .confirmation-card {
+        @apply mx-auto max-w-lg rounded-xl border border-slate-300 bg-white p-8 text-center shadow-card;
+    }
+
+    .confirmation-card__icon {
+        @apply mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-3xl text-emerald-600;
+    }
+
+    .confirmation-card h1 {
+        @apply text-2xl font-bold text-inecod-navy;
+    }
+
+    .confirmation-card p {
+        @apply mt-2 text-sm text-slate-700;
+    }
+
+    .confirmation-card__details {
+        @apply my-6 rounded-lg bg-slate-50 p-4 text-left text-sm;
+    }
+
+    .confirmation-card__details p {
+        @apply mt-0 border-b border-slate-200 py-2 last:border-0;
+    }
+
+    .confirmation-card__details strong {
+        @apply text-inecod-navy;
+    }
+
+    .muted {
+        @apply text-slate-600;
+    }
+
+    .card--narrow {
+        @apply mx-auto max-w-md;
+    }
+
+    .booking-note {
+        @apply mt-6 flex items-start gap-3 rounded-lg border border-slate-200 bg-slate-50 p-4 text-sm text-slate-600;
+    }
+
+    .booking-section {
+        @apply mb-10;
+    }
+
+    .booking-section__title {
+        @apply mb-4 flex items-center gap-2 text-lg font-bold text-inecod-navy;
+    }
+
+    .booking-search {
+        @apply flex flex-col gap-3 sm:flex-row;
+    }
+
+    .booking-search .form-control {
+        @apply flex-1;
+    }
+
+    .day-grid {
+        @apply grid gap-3 sm:grid-cols-2 lg:grid-cols-3;
+    }
+
+    .day-btn {
+        @apply flex cursor-pointer flex-col rounded-lg border border-slate-300 bg-white px-4 py-3 text-left transition hover:border-inecod-blue hover:bg-slate-50;
+    }
+
+    .day-btn.selected {
+        @apply border-inecod-blue bg-inecod-blue text-white hover:bg-inecod-blue-dark;
+    }
+
+    .day-btn__weekday {
+        @apply text-xs font-bold uppercase tracking-wide opacity-80;
+    }
+
+    .day-btn__date {
+        @apply mt-1 text-base font-bold;
+    }
+
+    .day-btn__count {
+        @apply mt-1 text-xs opacity-80;
+    }
+
+    .form-error {
+        @apply mt-1 text-sm font-medium text-red-600;
+    }
+
+    .form-control.is-invalid {
+        @apply border-red-500 ring-1 ring-red-200;
+    }
+
+    .btn-primary:disabled {
+        @apply cursor-not-allowed opacity-50 hover:bg-inecod-navy;
+    }
+}
